@@ -4,25 +4,43 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- SEO Metadata -->
+  <!-- ===================== SEARCH ENGINE METADATA ===================== -->
   <title>Pearls Academy | English Language Learning Institute</title>
-  <meta name="description" content="Pearls Academy provides simple, effective and engaging English language learning for Preschool, Primary, Junior and Secondary learners, with 15+ years of experience.">
-  <meta name="keywords" content="Pearls Academy, English learning, English institute, Spoken English, Written English, English for beginners, phonetics, examination preparation, Sri Lanka">
+  <meta name="description" content="Learn English with confidence at Pearls Academy. Spoken English, written English, phonetics and exam preparation for all levels. 15+ years experience.">
+  <meta name="keywords" content="Pearls Academy, English institute, spoken English, written English, English for beginners, phonetics and pronunciation, examination preparation, English classes Sri Lanka">
   <meta name="author" content="Pearls Academy">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0c2347">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+  <link rel="canonical" href="https://pearls-academy.vercel.app/">
 
-  <!-- Open Graph Metadata -->
+  <!-- ===================== OPEN GRAPH (Facebook, LinkedIn, WhatsApp) ===================== -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Pearls Academy | English Language Learning Institute">
-  <meta property="og:description" content="Simple, effective and engaging English learning for Preschool, Primary, Junior and Secondary learners. 15+ years of experience.">
+  <meta property="og:site_name" content="Pearls Academy">
   <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://pearls-academy.vercel.app/">
+  <meta property="og:title" content="Pearls Academy | English Language Learning Institute">
+  <meta property="og:description" content="Simple, effective and engaging English learning for preschool to secondary learners, with 15+ years of trusted experience.">
+  <meta property="og:image" content="https://pearls-academy.vercel.app/images2/WhatsApp%20Image%202026-11-29%20at%2019.34.48.jpeg">
+  <meta property="og:image:secure_url" content="https://pearls-academy.vercel.app/images2/WhatsApp%20Image%202026-11-29%20at%2019.34.48.jpeg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1284">
+  <meta property="og:image:height" content="560">
+  <meta property="og:image:alt" content="Students learning English together at Pearls Academy">
 
-  <!-- Favicon (uses logo) -->
+  <!-- ===================== TWITTER CARD ===================== -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pearls Academy | English Language Learning Institute">
+  <meta name="twitter:description" content="Simple, effective and engaging English learning for preschool to secondary learners, with 15+ years of trusted experience.">
+  <meta name="twitter:image" content="https://pearls-academy.vercel.app/images2/WhatsApp%20Image%202026-11-29%20at%2019.34.48.jpeg">
+  <meta name="twitter:image:alt" content="Students learning English together at Pearls Academy">
+
   <link rel="icon" href="Logo/logo.jpeg" type="image/jpeg">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- Bootstrap 5 CSS -->
@@ -37,18 +55,120 @@
   <!-- Progressive enhancement flag (enables reveal animations only when JS runs) -->
   <script>document.documentElement.className = "js";</script>
 
-  <!-- Structured Data - Educational Organization -->
+  <!-- ===================== STRUCTURED DATA (JSON-LD) ===================== -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    "name": "Pearls Academy",
-    "description": "English language learning institution for Preschool, Primary, Junior and Secondary learners.",
-    "email": "pearlsacademy351@gmail.com",
-    "telephone": "+94772726066",
-    "sameAs": [
-      "https://www.instagram.com/pearlsacademy30?igsi=MTllcXFodGpqeWs2cg==",
-      "https://www.facebook.com/share/1BnuLtBo1L/"
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://pearls-academy.vercel.app/#organization",
+        "name": "Pearls Academy",
+        "alternateName": "Pearls Academy English Institute",
+        "url": "https://pearls-academy.vercel.app/",
+        "description": "English language learning institution for preschool, primary, junior and secondary learners.",
+        "email": "pearlsacademy351@gmail.com",
+        "telephone": "+94772726066",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://pearls-academy.vercel.app/#logo",
+          "url": "https://pearls-academy.vercel.app/Logo/logo.jpeg",
+          "contentUrl": "https://pearls-academy.vercel.app/Logo/logo.jpeg",
+          "width": 327,
+          "height": 325,
+          "caption": "Pearls Academy logo"
+        },
+        "image": {
+          "@id": "https://pearls-academy.vercel.app/#logo"
+        },
+        "sameAs": [
+          "https://www.instagram.com/pearlsacademy30?igsi=MTllcXFodGpqeWs2cg==",
+          "https://www.facebook.com/share/1BnuLtBo1L/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://pearls-academy.vercel.app/#website",
+        "url": "https://pearls-academy.vercel.app/",
+        "name": "Pearls Academy",
+        "publisher": {
+          "@id": "https://pearls-academy.vercel.app/#organization"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://pearls-academy.vercel.app/#webpage",
+        "url": "https://pearls-academy.vercel.app/",
+        "name": "Pearls Academy | English Language Learning Institute",
+        "description": "Learn English with confidence at Pearls Academy. Spoken English, written English, phonetics and exam preparation for all levels. 15+ years experience.",
+        "isPartOf": {
+          "@id": "https://pearls-academy.vercel.app/#website"
+        },
+        "about": {
+          "@id": "https://pearls-academy.vercel.app/#organization"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://pearls-academy.vercel.app/images2/WhatsApp%20Image%202026-11-29%20at%2019.34.48.jpeg",
+          "width": 1284,
+          "height": 560
+        },
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who can join Pearls Academy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Learners from Preschool, Primary, Junior and Secondary levels can join."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What English programs do you offer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We offer Spoken English, Written English, English for Beginners, Phonetics & Pronunciation and Examination Preparation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer individual classes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Individual classes are available."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are group classes available?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Group classes are available."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide examination preparation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Examination preparation is one of our offered programs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I contact Pearls Academy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can contact Pearls Academy through WhatsApp or email."
+            }
+          }
+        ]
+      }
     ]
   }
   </script>
@@ -106,7 +226,7 @@
       <div class="row align-items-center">
         <div class="col-lg-6" data-aos="fade-right">
           <span class="hero-badge"><i class="bi bi-patch-check-fill"></i> 15+ Years of Trusted Experience</span>
-          <h1 class="text-reveal"><span class="rv-line">Learn English.<br></span><span class="rv-line text-gradient">Speak with Confidence.</span></h1>
+          <h1 class="text-reveal"><span class="rv-line">Learn English. <br></span><span class="rv-line text-gradient">Speak with Confidence.</span></h1>
           <p class="hero-lead">Empowering learners with simple, effective and engaging English learning methods.</p>
           <div class="hero-btns">
             <a class="btn btn-primary-custom btn-lg" href="#contact">Join Our Family</a>
@@ -132,7 +252,7 @@
         </div>
         <div class="col-lg-6 hero-visual" data-aos="fade-left">
           <div class="hero-img-wrap position-relative">
-            <img src="Images/img11.png" alt="Students learning together at Pearls Academy">
+            <img src="Images/img11.png" alt="Students learning together at Pearls Academy" loading="eager" fetchpriority="high" decoding="async">
           </div>
           <div class="float-card fc-1">
             <div class="fc-icon"><i class="bi bi-award"></i></div>
@@ -182,8 +302,8 @@
         <div class="row align-items-center g-5">
           <div class="col-lg-6" data-aos="fade-right">
             <div class="about-img-wrap">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='600'%20height='630'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3Ctext%20x='50%25'%20y='45%25'%20font-family='Poppins,sans-serif'%20font-size='26'%20fill='%237a4fd3'%20text-anchor='middle'%3EPearls%20Academy%3C/text%3E%3Ctext%20x='50%25'%20y='55%25'%20font-family='Poppins,sans-serif'%20font-size='16'%20fill='%235f6b8a'%20text-anchor='middle'%3ELife%20at%20Our%20Institute%3C/text%3E%3C/svg%3E"
-                   alt="Pearls Academy - Learning environment" data-src="Images/8c47ed2d-797b-43d8-b744-df416cafc39b.jpeg" loading="lazy">
+              <img src="images2/WhatsApp Image 2026-11-29 at 19.34.46.jpeg"
+                   alt="Pearls Academy English learning environment" loading="lazy" decoding="async">
             </div>
           </div>
           <div class="col-lg-6" data-aos="fade-left">
@@ -541,7 +661,7 @@
           <!-- Gallery Image 1 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in">
             <div class="gallery-item" data-full="Images/8c47ed2d-797b-43d8-b744-df416cafc39b.jpeg" data-caption="Learning at Pearls Academy">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/8c47ed2d-797b-43d8-b744-df416cafc39b.jpeg" alt="Learning at Pearls Academy" loading="lazy">
+              <img src="Images/8c47ed2d-797b-43d8-b744-df416cafc39b.jpeg" alt="Learning at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -549,7 +669,7 @@
           <!-- Gallery Image 2 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.05s">
             <div class="gallery-item" data-full="Images/img1.jpeg" data-caption="Our learning environment">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/img1.jpeg" alt="Our learning environment at Pearls Academy" loading="lazy">
+              <img src="Images/img1.jpeg" alt="Our learning environment at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -557,7 +677,7 @@
           <!-- Gallery Image 3 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.1s">
             <div class="gallery-item" data-full="Images/img2.jpeg" data-caption="Learning together">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/img2.jpeg" alt="Students learning together at Pearls Academy" loading="lazy">
+              <img src="Images/img2.jpeg" alt="Students learning together at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -565,7 +685,7 @@
           <!-- Gallery Image 4 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.15s">
             <div class="gallery-item" data-full="Images/img3.jpeg" data-caption="Learning through fun">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/img3.jpeg" alt="Engaging learning activities at Pearls Academy" loading="lazy">
+              <img src="Images/img3.jpeg" alt="Engaging learning activities at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -573,7 +693,7 @@
           <!-- Gallery Image 5 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in">
             <div class="gallery-item" data-full="Images/img11.png" data-caption="Classroom moments">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/img11.png" alt="Classroom moments at Pearls Academy" loading="lazy">
+              <img src="Images/img11.png" alt="Classroom moments at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -581,7 +701,7 @@
           <!-- Gallery Image 6 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.05s">
             <div class="gallery-item" data-full="Images/i4.jpeg" data-caption="Life at our institute">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/i4.jpeg" alt="Life at Pearls Academy institute" loading="lazy">
+              <img src="Images/i4.jpeg" alt="Life at Pearls Academy institute" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -589,7 +709,7 @@
           <!-- Gallery Image 7 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.1s">
             <div class="gallery-item" data-full="Images/i5.jpeg" data-caption="Time with friends">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/i5.jpeg" alt="Students spending time with friends at Pearls Academy" loading="lazy">
+              <img src="Images/i5.jpeg" alt="Students spending time with friends at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -597,7 +717,7 @@
           <!-- Gallery Image 8 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.15s">
             <div class="gallery-item" data-full="Images/i6.jpeg" data-caption="Learning together">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/i6.jpeg" alt="Students learning together at Pearls Academy" loading="lazy">
+              <img src="Images/i6.jpeg" alt="Students learning together at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -605,7 +725,7 @@
           <!-- Gallery Image 9 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in">
             <div class="gallery-item" data-full="Images/i7.jpeg" data-caption="A friendly classroom">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/i7.jpeg" alt="A friendly classroom at Pearls Academy" loading="lazy">
+              <img src="Images/i7.jpeg" alt="A friendly classroom at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -613,7 +733,7 @@
           <!-- Gallery Image 10 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.05s">
             <div class="gallery-item" data-full="Images/i8.jpeg" data-caption="Moments at Pearls">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/i8.jpeg" alt="Memorable moments at Pearls Academy" loading="lazy">
+              <img src="Images/i8.jpeg" alt="Memorable moments at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -621,7 +741,7 @@
           <!-- Gallery Image 11 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.1s">
             <div class="gallery-item" data-full="Images/i9.jpeg" data-caption="Enjoying English">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/i9.jpeg" alt="Enjoying English learning at Pearls Academy" loading="lazy">
+              <img src="Images/i9.jpeg" alt="Enjoying English learning at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -629,7 +749,7 @@
           <!-- Gallery Image 12 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.15s">
             <div class="gallery-item" data-full="Images/i10.jpeg" data-caption="Friendly learning space">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/i10.jpeg" alt="Friendly learning space at Pearls Academy" loading="lazy">
+              <img src="Images/i10.jpeg" alt="Friendly learning space at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -637,7 +757,7 @@
           <!-- Gallery Image 13 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in">
             <div class="gallery-item" data-full="Images/i11.jpeg" data-caption="Together we grow">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/i11.jpeg" alt="Growing together at Pearls Academy" loading="lazy">
+              <img src="Images/i11.jpeg" alt="Growing together at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -645,7 +765,7 @@
           <!-- Gallery Image 14 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.05s">
             <div class="gallery-item" data-full="Images/i12.jpeg" data-caption="Learning with joy">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/i12.jpeg" alt="Learning with joy at Pearls Academy" loading="lazy">
+              <img src="Images/i12.jpeg" alt="Learning with joy at Pearls Academy" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
@@ -653,17 +773,41 @@
           <!-- Gallery Image 15 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.1s">
             <div class="gallery-item" data-full="Images/7b6e43f6-1763-4b74-9904-4ddcdc12b7ed.jpeg" data-caption="Our Pearls family">
-              <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='400'%20height='360'%3E%3Crect%20width='100%25'%20height='100%25'%20fill='%23eef2ff'/%3E%3C/svg%3E" data-src="Images/7b6e43f6-1763-4b74-9904-4ddcdc12b7ed.jpeg" alt="The Pearls Academy family" loading="lazy">
+              <img src="Images/7b6e43f6-1763-4b74-9904-4ddcdc12b7ed.jpeg" alt="The Pearls Academy family" loading="lazy" decoding="async">
               <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
               <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
           </div>
-          <!-- Add More placeholder -->
+          <!-- Gallery Image 16 -->
           <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.15s">
-            <div class="gallery-item placeholder mini">
-              <div class="ph-icon"><i class="bi bi-plus-lg"></i></div>
-              <strong>Add More</strong>
-              <span>More Moments Coming Soon</span>
+            <div class="gallery-item" data-full="images2/WhatsApp Image 2026-11-29 at 19.34.47 (1).jpeg" data-caption="Life at Pearls Academy">
+              <img src="images2/WhatsApp Image 2026-11-29 at 19.34.47 (1).jpeg" alt="Students learning together at Pearls Academy" loading="lazy" decoding="async">
+              <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
+              <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
+            </div>
+          </div>
+          <!-- Gallery Image 17 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in">
+            <div class="gallery-item" data-full="images2/WhatsApp Image 2026-11-29 at 19.34.48 (1).jpeg" data-caption="Learning English together">
+              <img src="images2/WhatsApp Image 2026-11-29 at 19.34.48 (1).jpeg" alt="Pearls Academy learners in an English class" loading="lazy" decoding="async">
+              <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
+              <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
+            </div>
+          </div>
+          <!-- Gallery Image 18 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.05s">
+            <div class="gallery-item" data-full="images2/WhatsApp Image 2026-11-29 at 19.34.48.jpeg" data-caption="Classroom moments">
+              <img src="images2/WhatsApp Image 2026-11-29 at 19.34.48.jpeg" alt="Classroom moments at Pearls Academy" loading="lazy" decoding="async">
+              <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
+              <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
+            </div>
+          </div>
+          <!-- Gallery Image 19 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" style="transition-delay:.1s">
+            <div class="gallery-item" data-full="images2/WhatsApp Image 2026-11-29 at 19.34.49.jpeg" data-caption="Our Pearls family">
+              <img src="images2/WhatsApp Image 2026-11-29 at 19.34.49.jpeg" alt="Pearls Academy students and tutors together" loading="lazy" decoding="async">
+              <div class="gallery-overlay"><span class="gallery-caption"><i class="bi bi-zoom-in"></i></span></div>
+              <div class="gallery-zoom"><i class="bi bi-arrows-fullscreen"></i></div>
             </div>
           </div>
         </div>
@@ -815,61 +959,61 @@
           <div class="col-lg-8">
             <div class="accordion faq-accordion" id="faqAccordion">
               <div class="accordion-item" data-aos="zoom-in">
-                <h2 class="accordion-header">
+                <h3 class="accordion-header">
                   <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
                     Who can join Pearls Academy?
                   </button>
-                </h2>
+                </h3>
                 <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
                   <div class="accordion-body">Learners from Preschool, Primary, Junior and Secondary levels can join.</div>
                 </div>
               </div>
               <div class="accordion-item" data-aos="zoom-in">
-                <h2 class="accordion-header">
+                <h3 class="accordion-header">
                   <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
                     What English programs do you offer?
                   </button>
-                </h2>
+                </h3>
                 <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                   <div class="accordion-body">We offer Spoken English, Written English, English for Beginners, Phonetics &amp; Pronunciation and Examination Preparation.</div>
                 </div>
               </div>
               <div class="accordion-item" data-aos="zoom-in">
-                <h2 class="accordion-header">
+                <h3 class="accordion-header">
                   <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
                     Do you offer individual classes?
                   </button>
-                </h2>
+                </h3>
                 <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                   <div class="accordion-body">Yes. Individual classes are available.</div>
                 </div>
               </div>
               <div class="accordion-item" data-aos="zoom-in">
-                <h2 class="accordion-header">
+                <h3 class="accordion-header">
                   <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
                     Are group classes available?
                   </button>
-                </h2>
+                </h3>
                 <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                   <div class="accordion-body">Yes. Group classes are available.</div>
                 </div>
               </div>
               <div class="accordion-item" data-aos="zoom-in">
-                <h2 class="accordion-header">
+                <h3 class="accordion-header">
                   <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
                     Do you provide examination preparation?
                   </button>
-                </h2>
+                </h3>
                 <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                   <div class="accordion-body">Yes. Examination preparation is one of our offered programs.</div>
                 </div>
               </div>
               <div class="accordion-item" data-aos="zoom-in">
-                <h2 class="accordion-header">
+                <h3 class="accordion-header">
                   <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
                     How can I contact Pearls Academy?
                   </button>
-                </h2>
+                </h3>
                 <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                   <div class="accordion-body">You can contact Pearls Academy through WhatsApp or email.</div>
                 </div>

@@ -231,7 +231,7 @@
       '<button class="lightbox-close" aria-label="Close image preview"><i class="bi bi-x-lg"></i></button>' +
       '<button class="lightbox-nav lightbox-prev" aria-label="Previous image"><i class="bi bi-chevron-left"></i></button>' +
       '<button class="lightbox-nav lightbox-next" aria-label="Next image"><i class="bi bi-chevron-right"></i></button>' +
-      '<div class="lightbox-content"><img src="" alt="" /><p class="lightbox-caption"></p></div>';
+      '<div class="lightbox-content"><img alt="" /><p class="lightbox-caption"></p></div>';
     document.body.appendChild(lightbox);
 
     const lbImg = lightbox.querySelector("img");

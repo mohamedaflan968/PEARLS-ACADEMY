@@ -1,0 +1,9 @@
+# robots.txt for Pearls Academy
+# https://pearls-academy.vercel.app/
+
+User-agent: *
+Allow: /
+
+# CSS, JavaScript and images stay crawlable so Googlebot can render the pages correctly.
+
+Sitemap: https://pearls-academy.vercel.app/sitemap.xml
